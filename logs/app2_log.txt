@@ -1,0 +1,437 @@
+[2026-06-01 10:00:01.102] [INFO] [AuthService] - Client connection established from IP: 192.168.1.45:54321
+[2026-06-01 10:00:01.150] [INFO] [AuthService] - User authentication request received for username: 'ShadowHunter99'
+[2026-06-01 10:00:01.320] [SUCCESS] [AuthService] - User 'ShadowHunter99' (ID: USR-88412) logged in successfully. Session token generated.
+[2026-06-01 10:00:02.001] [INFO] [GameServer] - Player 'ShadowHunter99' (ID: USR-88412) joined world instance: NA-East-04
+[2026-06-01 10:00:03.112] [ERROR] [DatabasePool] - Connection timeout while fetching user profile for ID: USR-88412. Retrying query (Attempt 1/3).
+[2026-06-01 10:00:03.250] [SUCCESS] [DatabasePool] - Query re-executed successfully for profile ID: USR-88412.
+[2026-06-01 10:00:05.412] [INFO] [AuthService] - Client connection established from IP: 10.0.4.12:61204
+[2026-06-01 10:00:05.445] [INFO] [AuthService] - User authentication request received for username: 'PixelQueen'
+[2026-06-01 10:00:05.610] [WARNING] [AuthService] - Failed login attempt for username: 'PixelQueen'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:00:08.111] [INFO] [AuthService] - Client connection established from IP: 172.16.8.99:49812
+[2026-06-01 10:00:08.150] [INFO] [AuthService] - User authentication request received for username: 'DragonSlayerX'
+[2026-06-01 10:00:08.332] [SUCCESS] [AuthService] - User 'DragonSlayerX' (ID: USR-10294) logged in successfully. Session token generated.
+[2026-06-01 10:00:09.055] [INFO] [GameServer] - Player 'DragonSlayerX' (ID: USR-10294) joined world instance: EU-West-02
+[2026-06-01 10:00:10.402] [ERROR] [InventoryService] - Failed to sync inventory cache for user USR-10294. Cache miss on Redis cluster node redis-node-03.
+[2026-06-01 10:00:12.780] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) opened the in-game cash shop.
+[2026-06-01 10:00:15.102] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) initiated purchase for item: 'Legendary Sword Skin' (SKU: ITM-SKIN-001, Price: 1200 Gems).
+[2026-06-01 10:00:16.450] [SUCCESS] [PaymentGateway] - Transaction TXN-998123 processed successfully for user 'ShadowHunter99'. Amount: $9.99 USD.
+[2026-06-01 10:00:16.480] [SUCCESS] [StoreService] - Purchase complete. Item 'Legendary Sword Skin' added to inventory of user 'ShadowHunter99'.
+[2026-06-01 10:00:18.210] [ERROR] [PaymentGateway] - Webhook delivery failed for transaction TXN-998123. Endpoint responded with HTTP 504 Gateway Timeout.
+[2026-06-01 10:00:20.100] [INFO] [AuthService] - Client connection established from IP: 192.168.2.11:51230
+[2026-06-01 10:00:20.133] [INFO] [AuthService] - User authentication request received for username: 'NoobMaster'
+[2026-06-01 10:00:20.301] [SUCCESS] [AuthService] - User 'NoobMaster' (ID: USR-44102) logged in successfully. Session token generated.
+[2026-06-01 10:00:22.500] [INFO] [StoreService] - Player 'DragonSlayerX' (ID: USR-10294) opened the in-game cash shop.
+[2026-06-01 10:00:25.801] [INFO] [StoreService] - Player 'DragonSlayerX' (ID: USR-10294) initiated purchase for item: 'Battle Pass Season 4' (SKU: ITM-BP-004, Price: 2400 Gems).
+[2026-06-01 10:00:27.102] [INFO] [PaymentGateway] - Transaction TXN-998124 requested by user 'DragonSlayerX'. Awaiting user confirmation in payment window.
+[2026-06-01 10:00:32.405] [WARNING] [PaymentGateway] - Transaction TXN-998124 canceled by user 'DragonSlayerX' before completion.
+[2026-06-01 10:00:32.430] [INFO] [StoreService] - Purchase session aborted for item 'Battle Pass Season 4' by user 'DragonSlayerX'.
+[2026-06-01 10:00:35.001] [INFO] [AuthService] - Client connection established from IP: 10.0.4.12:61205
+[2026-06-01 10:00:35.030] [INFO] [AuthService] - User authentication request received for username: 'PixelQueen'
+[2026-06-01 10:00:35.195] [SUCCESS] [AuthService] - User 'PixelQueen' (ID: USR-55201) logged in successfully. Session token generated.
+[2026-06-01 10:00:38.120] [INFO] [GameServer] - Player 'PixelQueen' (ID: USR-55201) joined world instance: NA-East-04
+[2026-06-01 10:00:40.500] [INFO] [SessionManager] - Player 'ShadowHunter99' (ID: USR-88412) sent manual logout request.
+[2026-06-01 10:00:40.533] [SUCCESS] [SessionManager] - User 'ShadowHunter99' (ID: USR-88412) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:00:45.101] [INFO] [AuthService] - Client connection established from IP: 192.168.5.88:33214
+[2026-06-01 10:00:45.132] [INFO] [AuthService] - User authentication request received for username: 'ViperStrike'
+[2026-06-01 10:00:45.310] [WARNING] [AuthService] - Failed login attempt for username: 'ViperStrike'. Reason: Invalid credentials provided (User not found or wrong password).
+[2026-06-01 10:00:48.910] [ERROR] [MatchmakingService] - Failed to allocate server instance for queue ID: Q-NA-BR-09. Reason: All cluster worker nodes saturated.
+[2026-06-01 10:00:50.001] [INFO] [SystemDaemon] - Scheduled maintenance deployment notice broadcasted: Patch v2.1.0 deploying in 5 minutes.
+[2026-06-01 10:00:52.410] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) opened the in-game cash shop.
+[2026-06-01 10:00:55.200] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) initiated purchase for item: 'Mystic Pet Box x10' (SKU: ITM-BOX-010, Price: 1500 Gems).
+[2026-06-01 10:00:56.890] [SUCCESS] [PaymentGateway] - Transaction TXN-998125 processed successfully for user 'PixelQueen'. Amount: $14.99 USD.
+[2026-06-01 10:00:56.920] [SUCCESS] [StoreService] - Purchase complete. Item 'Mystic Pet Box x10' added to inventory of user 'PixelQueen'.
+[2026-06-01 10:01:02.110] [INFO] [AuthService] - Client connection established from IP: 10.2.1.44:41209
+[2026-06-01 10:01:02.145] [INFO] [AuthService] - User authentication request received for username: 'SpeedyGonzales'
+[2026-06-01 10:01:02.355] [SUCCESS] [AuthService] - User 'SpeedyGonzales' (ID: USR-99031) logged in successfully. Session token generated.
+[2026-06-01 10:01:05.001] [INFO] [SessionManager] - Player 'NoobMaster' (ID: USR-44102) sent manual logout request.
+[2026-06-01 10:01:05.032] [SUCCESS] [SessionManager] - User 'NoobMaster' (ID: USR-44102) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:01:08.412] [ERROR] [ChatService] - Packet drop rate exceeded threshold on socket connection for user USR-99031. Forcing socket buffer flush.
+[2026-06-01 10:01:10.500] [INFO] [AuthService] - Client connection established from IP: 192.168.1.105:59882
+[2026-06-01 10:01:10.531] [INFO] [AuthService] - User authentication request received for username: 'CyberNinja'
+[2026-06-01 10:01:10.710] [SUCCESS] [AuthService] - User 'CyberNinja' (ID: USR-77312) logged in successfully. Session token generated.
+[2026-06-01 10:01:15.221] [INFO] [AuthService] - Client connection established from IP: 172.20.10.5:65120
+[2026-06-01 10:01:15.250] [INFO] [AuthService] - User authentication request received for username: 'KratosFan'
+[2026-06-01 10:01:15.442] [WARNING] [AuthService] - Failed login attempt for username: 'KratosFan'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:01:20.110] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) opened the in-game cash shop.
+[2026-06-01 10:01:24.301] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) initiated purchase for item: 'Cyber Armor Set' (SKU: ITM-ARM-099, Price: 3000 Gems).
+[2026-06-01 10:01:26.102] [INFO] [PaymentGateway] - Transaction TXN-998126 requested by user 'CyberNinja'. Awaiting user confirmation in payment window.
+[2026-06-01 10:01:29.880] [WARNING] [PaymentGateway] - Transaction TXN-998126 canceled by user 'CyberNinja' before completion.
+[2026-06-01 10:01:29.910] [INFO] [StoreService] - Purchase session aborted for item 'Cyber Armor Set' by user 'CyberNinja'.
+[2026-06-01 10:01:32.400] [ERROR] [AnalyticsService] - Failed to push telemetry event 'store_purchase_aborted' to Kafka broker. Broker partition offline.
+[2026-06-01 10:01:35.001] [INFO] [AuthService] - Client connection established from IP: 172.20.10.5:65121
+[2026-06-01 10:01:35.035] [INFO] [AuthService] - User authentication request received for username: 'KratosFan'
+[2026-06-01 10:01:35.210] [SUCCESS] [AuthService] - User 'KratosFan' (ID: USR-66291) logged in successfully. Session token generated.
+[2026-06-01 10:01:40.120] [INFO] [GameServer] - Player 'KratosFan' (ID: USR-66291) joined world instance: US-Central-01
+[2026-06-01 10:01:45.001] [INFO] [SessionManager] - Player 'DragonSlayerX' (ID: USR-10294) sent manual logout request.
+[2026-06-01 10:01:45.030] [SUCCESS] [SessionManager] - User 'DragonSlayerX' (ID: USR-10294) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:01:50.412] [INFO] [AuthService] - Client connection established from IP: 10.0.1.88:51102
+[2026-06-01 10:01:50.445] [INFO] [AuthService] - User authentication request received for username: 'ElvenArcher'
+[2026-06-01 10:01:50.620] [SUCCESS] [AuthService] - User 'ElvenArcher' (ID: USR-33190) logged in successfully. Session token generated.
+[2026-06-01 10:01:55.100] [INFO] [StoreService] - Player 'ElvenArcher' (ID: USR-33190) opened the in-game cash shop.
+[2026-06-01 10:01:58.300] [INFO] [StoreService] - Player 'ElvenArcher' (ID: USR-33190) initiated purchase for item: 'Elven Bow Skin' (SKU: ITM-BOW-002, Price: 800 Gems).
+[2026-06-01 10:01:59.712] [SUCCESS] [PaymentGateway] - Transaction TXN-998127 processed successfully for user 'ElvenArcher'. Amount: $4.99 USD.
+[2026-06-01 10:01:59.740] [SUCCESS] [StoreService] - Purchase complete. Item 'Elven Bow Skin' added to inventory of user 'ElvenArcher'.
+[2026-06-01 10:02:02.100] [ERROR] [AssetServer] - Failed to verify checksum for bundle asset: 'env_biome_winter_lod2.pak'. File corrupted on disk.
+[2026-06-01 10:02:05.110] [INFO] [AuthService] - Client connection established from IP: 192.168.4.15:44120
+[2026-06-01 10:02:05.140] [INFO] [AuthService] - User authentication request received for username: 'BadPasswordUser'
+[2026-06-01 10:02:05.322] [WARNING] [AuthService] - Failed login attempt for username: 'BadPasswordUser'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:02:10.001] [INFO] [SystemDaemon] - Patch v2.1.0 deployment sequence starting. Forcing client termination protocols.
+[2026-06-01 10:02:10.050] [WARNING] [SessionManager] - Force disconnecting player 'PixelQueen' (ID: USR-55201) due to game update (Patch v2.1.0).
+[2026-06-01 10:02:10.055] [SUCCESS] [SessionManager] - User 'PixelQueen' (ID: USR-55201) auto-logged out due to update. Session terminated.
+[2026-06-01 10:02:10.060] [WARNING] [SessionManager] - Force disconnecting player 'SpeedyGonzales' (ID: USR-99031) due to game update (Patch v2.1.0).
+[2026-06-01 10:02:10.064] [SUCCESS] [SessionManager] - User 'SpeedyGonzales' (ID: USR-99031) auto-logged out due to update. Session terminated.
+[2026-06-01 10:02:10.070] [WARNING] [SessionManager] - Force disconnecting player 'CyberNinja' (ID: USR-77312) due to game update (Patch v2.1.0).
+[2026-06-01 10:02:10.075] [SUCCESS] [SessionManager] - User 'CyberNinja' (ID: USR-77312) auto-logged out due to update. Session terminated.
+[2026-06-01 10:02:10.080] [WARNING] [SessionManager] - Force disconnecting player 'KratosFan' (ID: USR-66291) due to game update (Patch v2.1.0).
+[2026-06-01 10:02:10.085] [SUCCESS] [SessionManager] - User 'KratosFan' (ID: USR-66291) auto-logged out due to update. Session terminated.
+[2026-06-01 10:02:10.090] [WARNING] [SessionManager] - Force disconnecting player 'ElvenArcher' (ID: USR-33190) due to game update (Patch v2.1.0).
+[2026-06-01 10:02:10.095] [SUCCESS] [SessionManager] - User 'ElvenArcher' (ID: USR-33190) auto-logged out due to update. Session terminated.
+[2026-06-01 10:02:12.501] [ERROR] [GameServer] - Unhandled exception in thread 'PhysicsWorker-04': NullReferenceException at CharacterController.UpdateMotion() [Line 412].
+[2026-06-01 10:02:15.000] [INFO] [AuthService] - Client connection established from IP: 192.168.1.45:54330
+[2026-06-01 10:02:15.033] [INFO] [AuthService] - User authentication request received for username: 'ShadowHunter99'
+[2026-06-01 10:02:15.210] [SUCCESS] [AuthService] - User 'ShadowHunter99' (ID: USR-88412) logged in successfully. Session token generated.
+[2026-06-01 10:02:18.400] [INFO] [AuthService] - Client connection established from IP: 10.2.1.44:41215
+[2026-06-01 10:02:18.433] [INFO] [AuthService] - User authentication request received for username: 'SpeedyGonzales'
+[2026-06-01 10:02:18.610] [SUCCESS] [AuthService] - User 'SpeedyGonzales' (ID: USR-99031) logged in successfully. Session token generated.
+[2026-06-01 10:02:22.110] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) opened the in-game cash shop.
+[2026-06-01 10:02:25.500] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) initiated purchase for item: 'XP Booster 7-Day' (SKU: ITM-EXP-007, Price: 500 Gems).
+[2026-06-01 10:02:26.902] [SUCCESS] [PaymentGateway] - Transaction TXN-998128 processed successfully for user 'ShadowHunter99'. Amount: $3.99 USD.
+[2026-06-01 10:02:26.935] [SUCCESS] [StoreService] - Purchase complete. Item 'XP Booster 7-Day' added to inventory of user 'ShadowHunter99'.
+[2026-06-01 10:02:30.100] [INFO] [AuthService] - Client connection established from IP: 192.168.8.12:61902
+[2026-06-01 10:02:30.130] [INFO] [AuthService] - User authentication request received for username: 'HackerMan101'
+[2026-06-01 10:02:30.312] [WARNING] [AuthService] - Failed login attempt for username: 'HackerMan101'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:02:33.801] [ERROR] [AuthService] - Rate limit exceeded for IP address 192.168.8.12 on endpoint /api/v1/auth/login. Triggering temporary block.
+[2026-06-01 10:02:35.001] [INFO] [AuthService] - Client connection established from IP: 10.0.4.12:61210
+[2026-06-01 10:02:35.031] [INFO] [AuthService] - User authentication request received for username: 'PixelQueen'
+[2026-06-01 10:02:35.210] [SUCCESS] [AuthService] - User 'PixelQueen' (ID: USR-55201) logged in successfully. Session token generated.
+[2026-06-01 10:02:40.110] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) opened the in-game cash shop.
+[2026-06-01 10:02:44.200] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) initiated purchase for item: 'Mount Skin - Phantom Wolf' (SKU: ITM-MNT-012, Price: 2000 Gems).
+[2026-06-01 10:02:46.102] [INFO] [PaymentGateway] - Transaction TXN-998129 requested by user 'SpeedyGonzales'. Awaiting user confirmation in payment window.
+[2026-06-01 10:02:50.410] [WARNING] [PaymentGateway] - Transaction TXN-998129 canceled by user 'SpeedyGonzales' before completion.
+[2026-06-01 10:02:50.440] [INFO] [StoreService] - Purchase session aborted for item 'Mount Skin - Phantom Wolf' by user 'SpeedyGonzales'.
+[2026-06-01 10:02:55.001] [INFO] [AuthService] - Client connection established from IP: 172.16.8.99:49850
+[2026-06-01 10:02:55.035] [INFO] [AuthService] - User authentication request received for username: 'DragonSlayerX'
+[2026-06-01 10:02:55.212] [SUCCESS] [AuthService] - User 'DragonSlayerX' (ID: USR-10294) logged in successfully. Session token generated.
+[2026-06-01 10:03:00.120] [INFO] [SessionManager] - Player 'ShadowHunter99' (ID: USR-88412) sent manual logout request.
+[2026-06-01 10:03:00.150] [SUCCESS] [SessionManager] - User 'ShadowHunter99' (ID: USR-88412) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:03:05.100] [INFO] [AuthService] - Client connection established from IP: 192.168.9.44:55120
+[2026-06-01 10:03:05.133] [INFO] [AuthService] - User authentication request received for username: 'TestAccount'
+[2026-06-01 10:03:05.320] [WARNING] [AuthService] - Failed login attempt for username: 'TestAccount'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:03:08.410] [ERROR] [DatabasePool] - Deadlock detected on table 'user_sessions' during concurrent logout sweep. Transaction rolled back.
+[2026-06-01 10:03:10.500] [INFO] [StoreService] - Player 'DragonSlayerX' (ID: USR-10294) opened the in-game cash shop.
+[2026-06-01 10:03:14.210] [INFO] [StoreService] - Player 'DragonSlayerX' (ID: USR-10294) initiated purchase for item: 'Starter Pack Plus' (SKU: ITM-PK0-101, Price: 1000 Gems).
+[2026-06-01 10:03:15.801] [SUCCESS] [PaymentGateway] - Transaction TXN-998130 processed successfully for user 'DragonSlayerX'. Amount: $7.99 USD.
+[2026-06-01 10:03:15.830] [SUCCESS] [StoreService] - Purchase complete. Item 'Starter Pack Plus' added to inventory of user 'DragonSlayerX'.
+[2026-06-01 10:03:20.001] [INFO] [SessionManager] - Player 'SpeedyGonzales' (ID: USR-99031) sent manual logout request.
+[2026-06-01 10:03:20.030] [SUCCESS] [SessionManager] - User 'SpeedyGonzales' (ID: USR-99031) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:03:25.110] [INFO] [AuthService] - Client connection established from IP: 192.168.1.105:59901
+[2026-06-01 10:03:25.142] [INFO] [AuthService] - User authentication request received for username: 'CyberNinja'
+[2026-06-01 10:03:25.325] [SUCCESS] [AuthService] - User 'CyberNinja' (ID: USR-77312) logged in successfully. Session token generated.
+[2026-06-01 10:03:30.001] [INFO] [SystemDaemon] - Scheduled maintenance deployment notice broadcasted: Emergency hotfix v2.1.1 deploying in 3 minutes.
+[2026-06-01 10:03:35.410] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) opened the in-game cash shop.
+[2026-06-01 10:03:39.102] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) initiated purchase for item: 'Legendary Wings' (SKU: ITM-WNG-005, Price: 3500 Gems).
+[2026-06-01 10:03:41.201] [INFO] [PaymentGateway] - Transaction TXN-998131 requested by user 'PixelQueen'. Awaiting user confirmation in payment window.
+[2026-06-01 10:03:45.910] [WARNING] [PaymentGateway] - Transaction TXN-998131 canceled by user 'PixelQueen' before completion.
+[2026-06-01 10:03:45.945] [INFO] [StoreService] - Purchase session aborted for item 'Legendary Wings' by user 'PixelQueen'.
+[2026-06-01 10:03:50.110] [INFO] [AuthService] - Client connection established from IP: 192.168.3.22:42110
+[2026-06-01 10:03:50.140] [INFO] [AuthService] - User authentication request received for username: 'GamerGuy99'
+[2026-06-01 10:03:50.330] [WARNING] [AuthService] - Failed login attempt for username: 'GamerGuy99'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:03:55.001] [INFO] [SessionManager] - Player 'DragonSlayerX' (ID: USR-10294) sent manual logout request.
+[2026-06-01 10:03:55.033] [SUCCESS] [SessionManager] - User 'DragonSlayerX' (ID: USR-10294) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:04:00.001] [INFO] [SystemDaemon] - Emergency hotfix v2.1.1 deployment sequence starting. Forcing client termination protocols.
+[2026-06-01 10:04:00.050] [WARNING] [SessionManager] - Force disconnecting player 'PixelQueen' (ID: USR-55201) due to game update (Patch v2.1.1).
+[2026-06-01 10:04:00.055] [SUCCESS] [SessionManager] - User 'PixelQueen' (ID: USR-55201) auto-logged out due to update. Session terminated.
+[2026-06-01 10:04:00.060] [WARNING] [SessionManager] - Force disconnecting player 'CyberNinja' (ID: USR-77312) due to game update (Patch v2.1.1).
+[2026-06-01 10:04:00.065] [SUCCESS] [SessionManager] - User 'CyberNinja' (ID: USR-77312) auto-logged out due to update. Session terminated.
+[2026-06-01 10:04:02.110] [ERROR] [GameServer] - Failed to write persistent state for disconnected session USR-77312. Disk write operation aborted.
+[2026-06-01 10:04:05.110] [INFO] [AuthService] - Client connection established from IP: 192.168.3.22:42115
+[2026-06-01 10:04:05.145] [INFO] [AuthService] - User authentication request received for username: 'GamerGuy99'
+[2026-06-01 10:04:05.330] [SUCCESS] [AuthService] - User 'GamerGuy99' (ID: USR-11209) logged in successfully. Session token generated.
+[2026-06-01 10:04:10.210] [INFO] [AuthService] - Client connection established from IP: 10.0.4.12:61220
+[2026-06-01 10:04:10.240] [INFO] [AuthService] - User authentication request received for username: 'PixelQueen'
+[2026-06-01 10:04:10.420] [SUCCESS] [AuthService] - User 'PixelQueen' (ID: USR-55201) logged in successfully. Session token generated.
+[2026-06-01 10:04:15.500] [INFO] [StoreService] - Player 'GamerGuy99' (ID: USR-11209) opened the in-game cash shop.
+[2026-06-01 10:04:18.910] [INFO] [StoreService] - Player 'GamerGuy99' (ID: USR-11209) initiated purchase for item: 'Ultimate Bundle' (SKU: ITM-BND-999, Price: 5000 Gems).
+[2026-06-01 10:04:20.402] [SUCCESS] [PaymentGateway] - Transaction TXN-998132 processed successfully for user 'GamerGuy99'. Amount: $39.99 USD.
+[2026-06-01 10:04:20.435] [SUCCESS] [StoreService] - Purchase complete. Item 'Ultimate Bundle' added to inventory of user 'GamerGuy99'.
+[2026-06-01 10:04:25.101] [INFO] [AuthService] - Client connection established from IP: 192.168.7.55:31204
+[2026-06-01 10:04:25.132] [INFO] [AuthService] - User authentication request received for username: 'WrongUser123'
+[2026-06-01 10:04:25.315] [WARNING] [AuthService] - Failed login attempt for username: 'WrongUser123'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:04:30.120] [INFO] [SessionManager] - Player 'GamerGuy99' (ID: USR-11209) sent manual logout request.
+[2026-06-01 10:04:30.150] [SUCCESS] [SessionManager] - User 'GamerGuy99' (ID: USR-11209) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:04:35.400] [INFO] [AuthService] - Client connection established from IP: 192.168.1.45:54340
+[2026-06-01 10:04:35.433] [INFO] [AuthService] - User authentication request received for username: 'ShadowHunter99'
+[2026-06-01 10:04:35.610] [SUCCESS] [AuthService] - User 'ShadowHunter99' (ID: USR-88412) logged in successfully. Session token generated.
+[2026-06-01 10:04:40.100] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) opened the in-game cash shop.
+[2026-06-01 10:04:43.801] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) initiated purchase for item: 'Health Potion Bundle' (SKU: ITM-POT-050, Price: 300 Gems).
+[2026-06-01 10:04:45.210] [SUCCESS] [PaymentGateway] - Transaction TXN-998133 processed successfully for user 'PixelQueen'. Amount: $2.99 USD.
+[2026-06-01 10:04:45.240] [SUCCESS] [StoreService] - Purchase complete. Item 'Health Potion Bundle' added to inventory of user 'PixelQueen'.
+[2026-06-01 10:04:50.001] [INFO] [AuthService] - Client connection established from IP: 172.18.2.11:61120
+[2026-06-01 10:04:50.030] [INFO] [AuthService] - User authentication request received for username: 'ImpostorJoe'
+[2026-06-01 10:04:50.215] [WARNING] [AuthService] - Failed login attempt for username: 'ImpostorJoe'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:04:55.110] [INFO] [SessionManager] - Player 'PixelQueen' (ID: USR-55201) sent manual logout request.
+[2026-06-01 10:04:55.140] [SUCCESS] [SessionManager] - User 'PixelQueen' (ID: USR-55201) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:05:00.001] [INFO] [SystemDaemon] - Scheduled maintenance deployment notice broadcasted: Content Update v2.2.0 deploying in 5 minutes.
+[2026-06-01 10:05:05.120] [INFO] [AuthService] - Client connection established from IP: 10.2.1.44:41220
+[2026-06-01 10:05:05.150] [INFO] [AuthService] - User authentication request received for username: 'SpeedyGonzales'
+[2026-06-01 10:05:05.335] [SUCCESS] [AuthService] - User 'SpeedyGonzales' (ID: USR-99031) logged in successfully. Session token generated.
+[2026-06-01 10:05:10.500] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) opened the in-game cash shop.
+[2026-06-01 10:05:14.210] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) initiated purchase for item: 'Emote Pack - Dance' (SKU: ITM-EMT-003, Price: 400 Gems).
+[2026-06-01 10:05:16.102] [INFO] [PaymentGateway] - Transaction TXN-998134 requested by user 'ShadowHunter99'. Awaiting user confirmation in payment window.
+[2026-06-01 10:05:20.880] [WARNING] [PaymentGateway] - Transaction TXN-998134 canceled by user 'ShadowHunter99' before completion.
+[2026-06-01 10:05:20.910] [INFO] [StoreService] - Purchase session aborted for item 'Emote Pack - Dance' by user 'ShadowHunter99'.
+[2026-06-01 10:05:25.110] [INFO] [AuthService] - Client connection established from IP: 192.168.4.15:44155
+[2026-06-01 10:05:25.142] [INFO] [AuthService] - User authentication request received for username: 'BadPasswordUser'
+[2026-06-01 10:05:25.320] [WARNING] [AuthService] - Failed login attempt for username: 'BadPasswordUser'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:05:30.001] [INFO] [SessionManager] - Player 'SpeedyGonzales' (ID: USR-99031) sent manual logout request.
+[2026-06-01 10:05:30.033] [SUCCESS] [SessionManager] - User 'SpeedyGonzales' (ID: USR-99031) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:05:35.100] [INFO] [AuthService] - Client connection established from IP: 192.168.1.105:59950
+[2026-06-01 10:05:35.133] [INFO] [AuthService] - User authentication request received for username: 'CyberNinja'
+[2026-06-01 10:05:35.312] [SUCCESS] [AuthService] - User 'CyberNinja' (ID: USR-77312) logged in successfully. Session token generated.
+[2026-06-01 10:05:40.120] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) opened the in-game cash shop.
+[2026-06-01 10:05:44.201] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) initiated purchase for item: 'Weapon Wrap - Neon' (SKU: ITM-WRP-008, Price: 600 Gems).
+[2026-06-01 10:05:45.890] [SUCCESS] [PaymentGateway] - Transaction TXN-998135 processed successfully for user 'CyberNinja'. Amount: $4.99 USD.
+[2026-06-01 10:05:45.920] [SUCCESS] [StoreService] - Purchase complete. Item 'Weapon Wrap - Neon' added to inventory of user 'CyberNinja'.
+[2026-06-01 10:05:50.110] [INFO] [AuthService] - Client connection established from IP: 10.0.1.88:51150
+[2026-06-01 10:05:50.145] [INFO] [AuthService] - User authentication request received for username: 'ElvenArcher'
+[2026-06-01 10:05:50.330] [SUCCESS] [AuthService] - User 'ElvenArcher' (ID: USR-33190) logged in successfully. Session token generated.
+[2026-06-01 10:05:55.201] [ERROR] [VoiceServer] - Voice chat service failure on node voice-eu-01. Peer connection reset by remote host.
+[2026-06-01 10:06:00.001] [INFO] [SystemDaemon] - Content Update v2.2.0 deployment sequence starting. Forcing client termination protocols.
+[2026-06-01 10:06:00.050] [WARNING] [SessionManager] - Force disconnecting player 'ShadowHunter99' (ID: USR-88412) due to game update (Patch v2.2.0).
+[2026-06-01 10:06:00.055] [SUCCESS] [SessionManager] - User 'ShadowHunter99' (ID: USR-88412) auto-logged out due to update. Session terminated.
+[2026-06-01 10:06:00.060] [WARNING] [SessionManager] - Force disconnecting player 'CyberNinja' (ID: USR-77312) due to game update (Patch v2.2.0).
+[2026-06-01 10:06:00.065] [SUCCESS] [SessionManager] - User 'CyberNinja' (ID: USR-77312) auto-logged out due to update. Session terminated.
+[2026-06-01 10:06:00.070] [WARNING] [SessionManager] - Force disconnecting player 'ElvenArcher' (ID: USR-33190) due to game update (Patch v2.2.0).
+[2026-06-01 10:06:00.075] [SUCCESS] [SessionManager] - User 'ElvenArcher' (ID: USR-33190) auto-logged out due to update. Session terminated.
+[2026-06-01 10:06:05.100] [INFO] [AuthService] - Client connection established from IP: 192.168.1.45:54350
+[2026-06-01 10:06:05.133] [INFO] [AuthService] - User authentication request received for username: 'ShadowHunter99'
+[2026-06-01 10:06:05.320] [SUCCESS] [AuthService] - User 'ShadowHunter99' (ID: USR-88412) logged in successfully. Session token generated.
+[2026-06-01 10:06:10.110] [INFO] [AuthService] - Client connection established from IP: 192.168.8.12:61950
+[2026-06-01 10:06:10.142] [INFO] [AuthService] - User authentication request received for username: 'HackerMan101'
+[2026-06-01 10:06:10.330] [WARNING] [AuthService] - Failed login attempt for username: 'HackerMan101'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:06:15.200] [INFO] [AuthService] - Client connection established from IP: 192.168.1.105:59960
+[2026-06-01 10:06:15.230] [INFO] [AuthService] - User authentication request received for username: 'CyberNinja'
+[2026-06-01 10:06:15.415] [SUCCESS] [AuthService] - User 'CyberNinja' (ID: USR-77312) logged in successfully. Session token generated.
+[2026-06-01 10:06:20.100] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) opened the in-game cash shop.
+[2026-06-01 10:06:24.301] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) initiated purchase for item: 'Epic Cape' (SKU: ITM-CAP-021, Price: 1200 Gems).
+[2026-06-01 10:06:26.102] [SUCCESS] [PaymentGateway] - Transaction TXN-998136 processed successfully for user 'ShadowHunter99'. Amount: $9.99 USD.
+[2026-06-01 10:06:26.135] [SUCCESS] [StoreService] - Purchase complete. Item 'Epic Cape' added to inventory of user 'ShadowHunter99'.
+[2026-06-01 10:06:30.110] [INFO] [AuthService] - Client connection established from IP: 10.0.4.12:61230
+[2026-06-01 10:06:30.142] [INFO] [AuthService] - User authentication request received for username: 'PixelQueen'
+[2026-06-01 10:06:30.330] [SUCCESS] [AuthService] - User 'PixelQueen' (ID: USR-55201) logged in successfully. Session token generated.
+[2026-06-01 10:06:35.500] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) opened the in-game cash shop.
+[2026-06-01 10:06:39.110] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) initiated purchase for item: 'Legendary Shield' (SKU: ITM-SHL-004, Price: 2500 Gems).
+[2026-06-01 10:06:41.201] [INFO] [PaymentGateway] - Transaction TXN-998137 requested by user 'CyberNinja'. Awaiting user confirmation in payment window.
+[2026-06-01 10:06:45.880] [WARNING] [PaymentGateway] - Transaction TXN-998137 canceled by user 'CyberNinja' before completion.
+[2026-06-01 10:06:45.910] [INFO] [StoreService] - Purchase session aborted for item 'Legendary Shield' by user 'CyberNinja'.
+[2026-06-01 10:06:50.110] [INFO] [AuthService] - Client connection established from IP: 192.168.5.88:33250
+[2026-06-01 10:06:50.140] [INFO] [AuthService] - User authentication request received for username: 'ViperStrike'
+[2026-06-01 10:06:50.322] [WARNING] [AuthService] - Failed login attempt for username: 'ViperStrike'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:06:55.001] [INFO] [SessionManager] - Player 'ShadowHunter99' (ID: USR-88412) sent manual logout request.
+[2026-06-01 10:06:55.030] [SUCCESS] [SessionManager] - User 'ShadowHunter99' (ID: USR-88412) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:07:00.110] [INFO] [AuthService] - Client connection established from IP: 10.2.1.44:41250
+[2026-06-01 10:07:00.145] [INFO] [AuthService] - User authentication request received for username: 'SpeedyGonzales'
+[2026-06-01 10:07:00.335] [SUCCESS] [AuthService] - User 'SpeedyGonzales' (ID: USR-99031) logged in successfully. Session token generated.
+[2026-06-01 10:07:05.100] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) opened the in-game cash shop.
+[2026-06-01 10:07:09.201] [INFO] [StoreService] - Player 'PixelQueen' (ID: USR-55201) initiated purchase for item: 'Character Slot Expansion' (SKU: ITM-SLT-001, Price: 600 Gems).
+[2026-06-01 10:07:11.102] [SUCCESS] [PaymentGateway] - Transaction TXN-998138 processed successfully for user 'PixelQueen'. Amount: $4.99 USD.
+[2026-06-01 10:07:11.135] [SUCCESS] [StoreService] - Purchase complete. Item 'Character Slot Expansion' added to inventory of user 'PixelQueen'.
+[2026-06-01 10:07:15.110] [INFO] [AuthService] - Client connection established from IP: 192.168.9.44:55150
+[2026-06-01 10:07:15.142] [INFO] [AuthService] - User authentication request received for username: 'TestAccount'
+[2026-06-01 10:07:15.320] [WARNING] [AuthService] - Failed login attempt for username: 'TestAccount'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:07:18.410] [ERROR] [DatabasePool] - Read replica lag exceeded 2000ms. Routing auth verification queries to primary instance.
+[2026-06-01 10:07:20.001] [INFO] [SessionManager] - Player 'PixelQueen' (ID: USR-55201) sent manual logout request.
+[2026-06-01 10:07:20.033] [SUCCESS] [SessionManager] - User 'PixelQueen' (ID: USR-55201) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:07:25.100] [INFO] [AuthService] - Client connection established from IP: 172.20.10.5:65150
+[2026-06-01 10:07:25.132] [INFO] [AuthService] - User authentication request received for username: 'KratosFan'
+[2026-06-01 10:07:25.320] [SUCCESS] [AuthService] - User 'KratosFan' (ID: USR-66291) logged in successfully. Session token generated.
+[2026-06-01 10:07:30.120] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) opened the in-game cash shop.
+[2026-06-01 10:07:34.401] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) initiated purchase for item: 'Guild Name Change Token' (SKU: ITM-GILD-02, Price: 1500 Gems).
+[2026-06-01 10:07:36.102] [INFO] [PaymentGateway] - Transaction TXN-998139 requested by user 'SpeedyGonzales'. Awaiting user confirmation in payment window.
+[2026-06-01 10:07:40.500] [WARNING] [PaymentGateway] - Transaction TXN-998139 canceled by user 'SpeedyGonzales' before completion.
+[2026-06-01 10:07:40.530] [INFO] [StoreService] - Purchase session aborted for item 'Guild Name Change Token' by user 'SpeedyGonzales'.
+[2026-06-01 10:07:45.110] [INFO] [AuthService] - Client connection established from IP: 192.168.3.22:42150
+[2026-06-01 10:07:45.142] [INFO] [AuthService] - User authentication request received for username: 'GamerGuy99'
+[2026-06-01 10:07:45.325] [SUCCESS] [AuthService] - User 'GamerGuy99' (ID: USR-11209) logged in successfully. Session token generated.
+[2026-06-01 10:07:50.001] [INFO] [SessionManager] - Player 'CyberNinja' (ID: USR-77312) sent manual logout request.
+[2026-06-01 10:07:50.033] [SUCCESS] [SessionManager] - User 'CyberNinja' (ID: USR-77312) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:07:55.100] [INFO] [AuthService] - Client connection established from IP: 192.168.4.15:44199
+[2026-06-01 10:07:55.133] [INFO] [AuthService] - User authentication request received for username: 'BadPasswordUser'
+[2026-06-01 10:07:55.320] [WARNING] [AuthService] - Failed login attempt for username: 'BadPasswordUser'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:08:00.001] [INFO] [SystemDaemon] - Scheduled maintenance deployment notice broadcasted: Hotfix v2.2.1 deploying in 3 minutes.
+[2026-06-01 10:08:05.120] [INFO] [StoreService] - Player 'KratosFan' (ID: USR-66291) opened the in-game cash shop.
+[2026-06-01 10:08:09.102] [INFO] [StoreService] - Player 'KratosFan' (ID: USR-66291) initiated purchase for item: 'Axe Skin - Leviathan' (SKU: ITM-AXE-009, Price: 1800 Gems).
+[2026-06-01 10:08:11.102] [SUCCESS] [PaymentGateway] - Transaction TXN-998140 processed successfully for user 'KratosFan'. Amount: $14.99 USD.
+[2026-06-01 10:08:11.135] [SUCCESS] [StoreService] - Purchase complete. Item 'Axe Skin - Leviathan' added to inventory of user 'KratosFan'.
+[2026-06-01 10:08:15.110] [INFO] [AuthService] - Client connection established from IP: 172.18.2.11:61150
+[2026-06-01 10:08:15.142] [INFO] [AuthService] - User authentication request received for username: 'ImpostorJoe'
+[2026-06-01 10:08:15.330] [WARNING] [AuthService] - Failed login attempt for username: 'ImpostorJoe'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:08:20.100] [INFO] [SessionManager] - Player 'SpeedyGonzales' (ID: USR-99031) sent manual logout request.
+[2026-06-01 10:08:20.133] [SUCCESS] [SessionManager] - User 'SpeedyGonzales' (ID: USR-99031) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:08:25.110] [INFO] [AuthService] - Client connection established from IP: 192.168.7.55:31250
+[2026-06-01 10:08:25.142] [INFO] [AuthService] - User authentication request received for username: 'WrongUser123'
+[2026-06-01 10:08:25.325] [WARNING] [AuthService] - Failed login attempt for username: 'WrongUser123'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:08:30.001] [INFO] [SystemDaemon] - Hotfix v2.2.1 deployment sequence starting. Forcing client termination protocols.
+[2026-06-01 10:08:30.050] [WARNING] [SessionManager] - Force disconnecting player 'KratosFan' (ID: USR-66291) due to game update (Patch v2.2.1).
+[2026-06-01 10:08:30.055] [SUCCESS] [SessionManager] - User 'KratosFan' (ID: USR-66291) auto-logged out due to update. Session terminated.
+[2026-06-01 10:08:30.060] [WARNING] [SessionManager] - Force disconnecting player 'GamerGuy99' (ID: USR-11209) due to game update (Patch v2.2.1).
+[2026-06-01 10:08:30.065] [SUCCESS] [SessionManager] - User 'GamerGuy99' (ID: USR-11209) auto-logged out due to update. Session terminated.
+[2026-06-01 10:08:35.100] [INFO] [AuthService] - Client connection established from IP: 172.20.10.5:65180
+[2026-06-01 10:08:35.133] [INFO] [AuthService] - User authentication request received for username: 'KratosFan'
+[2026-06-01 10:08:35.320] [SUCCESS] [AuthService] - User 'KratosFan' (ID: USR-66291) logged in successfully. Session token generated.
+[2026-06-01 10:08:40.110] [INFO] [AuthService] - Client connection established from IP: 192.168.3.22:42180
+[2026-06-01 10:08:40.142] [INFO] [AuthService] - User authentication request received for username: 'GamerGuy99'
+[2026-06-01 10:08:40.330] [SUCCESS] [AuthService] - User 'GamerGuy99' (ID: USR-11209) logged in successfully. Session token generated.
+[2026-06-01 10:08:45.200] [INFO] [StoreService] - Player 'KratosFan' (ID: USR-66291) opened the in-game cash shop.
+[2026-06-01 10:08:49.102] [INFO] [StoreService] - Player 'KratosFan' (ID: USR-66291) initiated purchase for item: 'Shield Skin - Spartan' (SKU: ITM-SHL-011, Price: 1100 Gems).
+[2026-06-01 10:08:51.201] [SUCCESS] [PaymentGateway] - Transaction TXN-998141 requested by user 'KratosFan'. Awaiting user confirmation in payment window.
+[2026-06-01 10:08:55.880] [WARNING] [PaymentGateway] - Transaction TXN-998141 canceled by user 'KratosFan' before completion.
+[2026-06-01 10:08:55.910] [INFO] [StoreService] - Purchase session aborted for item 'Shield Skin - Spartan' by user 'KratosFan'.
+[2026-06-01 10:08:58.210] [ERROR] [PaymentGateway] - Tokenization service threw exception: Decryption failed for credit card vault token.
+[2026-06-01 10:09:00.110] [INFO] [AuthService] - Client connection established from IP: 192.168.8.12:61999
+[2026-06-01 10:09:00.145] [INFO] [AuthService] - User authentication request received for username: 'HackerMan101'
+[2026-06-01 10:09:00.335] [WARNING] [AuthService] - Failed login attempt for username: 'HackerMan101'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:09:05.100] [INFO] [SessionManager] - Player 'KratosFan' (ID: USR-66291) sent manual logout request.
+[2026-06-01 10:09:05.133] [SUCCESS] [SessionManager] - User 'KratosFan' (ID: USR-66291) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:09:10.110] [INFO] [AuthService] - Client connection established from IP: 192.168.5.88:33299
+[2026-06-01 10:09:10.142] [INFO] [AuthService] - User authentication request received for username: 'ViperStrike'
+[2026-06-01 10:09:10.320] [WARNING] [AuthService] - Failed login attempt for username: 'ViperStrike'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:09:15.120] [INFO] [StoreService] - Player 'GamerGuy99' (ID: USR-11209) opened the in-game cash shop.
+[2026-06-01 10:09:19.401] [INFO] [StoreService] - Player 'GamerGuy99' (ID: USR-11209) initiated purchase for item: 'Energy Pack Large' (SKU: ITM-NRG-050, Price: 800 Gems).
+[2026-06-01 10:09:21.102] [SUCCESS] [PaymentGateway] - Transaction TXN-998142 processed successfully for user 'GamerGuy99'. Amount: $6.99 USD.
+[2026-06-01 10:09:21.135] [SUCCESS] [StoreService] - Purchase complete. Item 'Energy Pack Large' added to inventory of user 'GamerGuy99'.
+[2026-06-01 10:09:25.110] [INFO] [AuthService] - Client connection established from IP: 192.168.9.44:55199
+[2026-06-01 10:09:25.142] [INFO] [AuthService] - User authentication request received for username: 'TestAccount'
+[2026-06-01 10:09:25.320] [WARNING] [AuthService] - Failed login attempt for username: 'TestAccount'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:09:30.001] [INFO] [SessionManager] - Player 'GamerGuy99' (ID: USR-11209) sent manual logout request.
+[2026-06-01 10:09:30.033] [SUCCESS] [SessionManager] - User 'GamerGuy99' (ID: USR-11209) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:09:35.100] [INFO] [AuthService] - Client connection established from IP: 192.168.1.45:54399
+[2026-06-01 10:09:35.133] [INFO] [AuthService] - User authentication request received for username: 'ShadowHunter99'
+[2026-06-01 10:09:35.320] [SUCCESS] [AuthService] - User 'ShadowHunter99' (ID: USR-88412) logged in successfully. Session token generated.
+[2026-06-01 10:09:40.110] [INFO] [AuthService] - Client connection established from IP: 10.2.1.44:41299
+[2026-06-01 10:09:40.145] [INFO] [AuthService] - User authentication request received for username: 'SpeedyGonzales'
+[2026-06-01 10:09:40.335] [SUCCESS] [AuthService] - User 'SpeedyGonzales' (ID: USR-99031) logged in successfully. Session token generated.
+[2026-06-01 10:09:45.200] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) opened the in-game cash shop.
+[2026-06-01 10:09:49.102] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) initiated purchase for item: 'Pet Dragon Hatchling' (SKU: ITM-PET-900, Price: 4000 Gems).
+[2026-06-01 10:09:51.201] [SUCCESS] [PaymentGateway] - Transaction TXN-998143 requested by user 'ShadowHunter99'. Awaiting user confirmation in payment window.
+[2026-06-01 10:09:55.880] [WARNING] [PaymentGateway] - Transaction TXN-998143 canceled by user 'ShadowHunter99' before completion.
+[2026-06-01 10:09:55.910] [INFO] [StoreService] - Purchase session aborted for item 'Pet Dragon Hatchling' by user 'ShadowHunter99'.
+[2026-06-01 10:10:00.001] [INFO] [SystemDaemon] - Scheduled maintenance deployment notice broadcasted: Major Update v3.0.0 deploying in 5 minutes.
+[2026-06-01 10:10:05.110] [INFO] [AuthService] - Client connection established from IP: 192.168.4.15:44250
+[2026-06-01 10:10:05.142] [INFO] [AuthService] - User authentication request received for username: 'BadPasswordUser'
+[2026-06-01 10:10:05.320] [WARNING] [AuthService] - Failed login attempt for username: 'BadPasswordUser'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:10:10.120] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) opened the in-game cash shop.
+[2026-06-01 10:10:14.401] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) initiated purchase for item: 'VIP Membership 30-Day' (SKU: ITM-VIP-030, Price: 2500 Gems).
+[2026-06-01 10:10:16.102] [SUCCESS] [PaymentGateway] - Transaction TXN-998144 processed successfully for user 'SpeedyGonzales'. Amount: $19.99 USD.
+[2026-06-01 10:10:16.135] [SUCCESS] [StoreService] - Purchase complete. Item 'VIP Membership 30-Day' added to inventory of user 'SpeedyGonzales'.
+[2026-06-01 10:10:20.110] [INFO] [AuthService] - Client connection established from IP: 172.18.2.11:61199
+[2026-06-01 10:10:20.142] [INFO] [AuthService] - User authentication request received for username: 'ImpostorJoe'
+[2026-06-01 10:10:20.330] [WARNING] [AuthService] - Failed login attempt for username: 'ImpostorJoe'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:10:25.100] [INFO] [SessionManager] - Player 'ShadowHunter99' (ID: USR-88412) sent manual logout request.
+[2026-06-01 10:10:25.133] [SUCCESS] [SessionManager] - User 'ShadowHunter99' (ID: USR-88412) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:10:30.110] [INFO] [AuthService] - Client connection established from IP: 192.168.7.55:31299
+[2026-06-01 10:10:30.142] [INFO] [AuthService] - User authentication request received for username: 'WrongUser123'
+[2026-06-01 10:10:30.325] [WARNING] [AuthService] - Failed login attempt for username: 'WrongUser123'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:10:35.100] [INFO] [AuthService] - Client connection established from IP: 192.168.1.105:59999
+[2026-06-01 10:10:35.133] [INFO] [AuthService] - User authentication request received for username: 'CyberNinja'
+[2026-06-01 10:10:35.312] [SUCCESS] [AuthService] - User 'CyberNinja' (ID: USR-77312) logged in successfully. Session token generated.
+[2026-06-01 10:10:40.120] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) opened the in-game cash shop.
+[2026-06-01 10:10:44.201] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) initiated purchase for item: 'Weapon Crate x5' (SKU: ITM-CRT-005, Price: 750 Gems).
+[2026-06-01 10:10:45.890] [SUCCESS] [PaymentGateway] - Transaction TXN-998145 processed successfully for user 'CyberNinja'. Amount: $5.99 USD.
+[2026-06-01 10:10:45.920] [SUCCESS] [StoreService] - Purchase complete. Item 'Weapon Crate x5' added to inventory of user 'CyberNinja'.
+[2026-06-01 10:10:50.001] [INFO] [SessionManager] - Player 'SpeedyGonzales' (ID: USR-99031) sent manual logout request.
+[2026-06-01 10:10:50.033] [SUCCESS] [SessionManager] - User 'SpeedyGonzales' (ID: USR-99031) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:10:55.110] [INFO] [AuthService] - Client connection established from IP: 10.0.1.88:51199
+[2026-06-01 10:10:55.145] [INFO] [AuthService] - User authentication request received for username: 'ElvenArcher'
+[2026-06-01 10:10:55.330] [SUCCESS] [AuthService] - User 'ElvenArcher' (ID: USR-33190) logged in successfully. Session token generated.
+[2026-06-01 10:11:00.001] [INFO] [SystemDaemon] - Major Update v3.0.0 deployment sequence starting. Forcing client termination protocols.
+[2026-06-01 10:11:00.050] [WARNING] [SessionManager] - Force disconnecting player 'CyberNinja' (ID: USR-77312) due to game update (Patch v3.0.0).
+[2026-06-01 10:11:00.055] [SUCCESS] [SessionManager] - User 'CyberNinja' (ID: USR-77312) auto-logged out due to update. Session terminated.
+[2026-06-01 10:11:00.060] [WARNING] [SessionManager] - Force disconnecting player 'ElvenArcher' (ID: USR-33190) due to game update (Patch v3.0.0).
+[2026-06-01 10:11:00.065] [SUCCESS] [SessionManager] - User 'ElvenArcher' (ID: USR-33190) auto-logged out due to update. Session terminated.
+[2026-06-01 10:11:05.100] [INFO] [AuthService] - Client connection established from IP: 192.168.1.105:60001
+[2026-06-01 10:11:05.133] [INFO] [AuthService] - User authentication request received for username: 'CyberNinja'
+[2026-06-01 10:11:05.312] [SUCCESS] [AuthService] - User 'CyberNinja' (ID: USR-77312) logged in successfully. Session token generated.
+[2026-06-01 10:11:10.110] [INFO] [AuthService] - Client connection established from IP: 10.0.1.88:51200
+[2026-06-01 10:11:10.145] [INFO] [AuthService] - User authentication request received for username: 'ElvenArcher'
+[2026-06-01 10:11:10.330] [SUCCESS] [AuthService] - User 'ElvenArcher' (ID: USR-33190) logged in successfully. Session token generated.
+[2026-06-01 10:11:15.200] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) opened the in-game cash shop.
+[2026-06-01 10:11:19.102] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) initiated purchase for item: 'Expansion Pack v3' (SKU: ITM-EXP-300, Price: 3000 Gems).
+[2026-06-01 10:11:21.201] [SUCCESS] [PaymentGateway] - Transaction TXN-998146 requested by user 'CyberNinja'. Awaiting user confirmation in payment window.
+[2026-06-01 10:11:25.880] [WARNING] [PaymentGateway] - Transaction TXN-998146 canceled by user 'CyberNinja' before completion.
+[2026-06-01 10:11:25.910] [INFO] [StoreService] - Purchase session aborted for item 'Expansion Pack v3' by user 'CyberNinja'.
+[2026-06-01 10:11:30.110] [INFO] [AuthService] - Client connection established from IP: 192.168.8.12:62001
+[2026-06-01 10:11:30.145] [INFO] [AuthService] - User authentication request received for username: 'HackerMan101'
+[2026-06-01 10:11:30.335] [WARNING] [AuthService] - Failed login attempt for username: 'HackerMan101'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:11:35.100] [INFO] [SessionManager] - Player 'CyberNinja' (ID: USR-77312) sent manual logout request.
+[2026-06-01 10:11:35.133] [SUCCESS] [SessionManager] - User 'CyberNinja' (ID: USR-77312) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:11:40.110] [INFO] [AuthService] - Client connection established from IP: 192.168.5.88:33301
+[2026-06-01 10:11:40.142] [INFO] [AuthService] - User authentication request received for username: 'ViperStrike'
+[2026-06-01 10:11:40.320] [WARNING] [AuthService] - Failed login attempt for username: 'ViperStrike'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:11:45.120] [INFO] [StoreService] - Player 'ElvenArcher' (ID: USR-33190) opened the in-game cash shop.
+[2026-06-01 10:11:49.401] [INFO] [StoreService] - Player 'ElvenArcher' (ID: USR-33190) initiated purchase for item: 'Quiver Skin - Emerald' (SKU: ITM-QVR-002, Price: 900 Gems).
+[2026-06-01 10:11:51.102] [SUCCESS] [PaymentGateway] - Transaction TXN-998147 processed successfully for user 'ElvenArcher'. Amount: $7.99 USD.
+[2026-06-01 10:11:51.135] [SUCCESS] [StoreService] - Purchase complete. Item 'Quiver Skin - Emerald' added to inventory of user 'ElvenArcher'.
+[2026-06-01 10:11:55.110] [INFO] [AuthService] - Client connection established from IP: 192.168.9.44:55201
+[2026-06-01 10:11:55.142] [INFO] [AuthService] - User authentication request received for username: 'TestAccount'
+[2026-06-01 10:11:55.320] [WARNING] [AuthService] - Failed login attempt for username: 'TestAccount'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:12:00.001] [INFO] [SessionManager] - Player 'ElvenArcher' (ID: USR-33190) sent manual logout request.
+[2026-06-01 10:12:00.033] [SUCCESS] [SessionManager] - User 'ElvenArcher' (ID: USR-33190) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:12:05.100] [INFO] [AuthService] - Client connection established from IP: 192.168.1.45:54401
+[2026-06-01 10:12:05.133] [INFO] [AuthService] - User authentication request received for username: 'ShadowHunter99'
+[2026-06-01 10:12:05.320] [SUCCESS] [AuthService] - User 'ShadowHunter99' (ID: USR-88412) logged in successfully. Session token generated.
+[2026-06-01 10:12:10.110] [INFO] [AuthService] - Client connection established from IP: 10.2.1.44:41301
+[2026-06-01 10:12:10.145] [INFO] [AuthService] - User authentication request received for username: 'SpeedyGonzales'
+[2026-06-01 10:12:10.335] [SUCCESS] [AuthService] - User 'SpeedyGonzales' (ID: USR-99031) logged in successfully. Session token generated.
+[2026-06-01 10:12:15.200] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) opened the in-game cash shop.
+[2026-06-01 10:12:19.102] [INFO] [StoreService] - Player 'ShadowHunter99' (ID: USR-88412) initiated purchase for item: 'Guild Flag Customizer' (SKU: ITM-FLG-001, Price: 500 Gems).
+[2026-06-01 10:12:21.201] [SUCCESS] [PaymentGateway] - Transaction TXN-998148 requested by user 'ShadowHunter99'. Awaiting user confirmation in payment window.
+[2026-06-01 10:12:25.880] [WARNING] [PaymentGateway] - Transaction TXN-998148 canceled by user 'ShadowHunter99' before completion.
+[2026-06-01 10:12:25.910] [INFO] [StoreService] - Purchase session aborted for item 'Guild Flag Customizer' by user 'ShadowHunter99'.
+[2026-06-01 10:12:30.001] [INFO] [SystemDaemon] - Scheduled maintenance deployment notice broadcasted: Hotfix v3.0.1 deploying in 3 minutes.
+[2026-06-01 10:12:35.110] [INFO] [AuthService] - Client connection established from IP: 192.168.4.15:44300
+[2026-06-01 10:12:35.142] [INFO] [AuthService] - User authentication request received for username: 'BadPasswordUser'
+[2026-06-01 10:12:35.320] [WARNING] [AuthService] - Failed login attempt for username: 'BadPasswordUser'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:12:40.120] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) opened the in-game cash shop.
+[2026-06-01 10:12:44.401] [INFO] [StoreService] - Player 'SpeedyGonzales' (ID: USR-99031) initiated purchase for item: 'Mount Upgrade Token' (SKU: ITM-MNT-055, Price: 1200 Gems).
+[2026-06-01 10:12:46.102] [SUCCESS] [PaymentGateway] - Transaction TXN-998149 processed successfully for user 'SpeedyGonzales'. Amount: $9.99 USD.
+[2026-06-01 10:12:46.135] [SUCCESS] [StoreService] - Purchase complete. Item 'Mount Upgrade Token' added to inventory of user 'SpeedyGonzales'.
+[2026-06-01 10:12:50.110] [INFO] [AuthService] - Client connection established from IP: 172.18.2.11:61201
+[2026-06-01 10:12:50.142] [INFO] [AuthService] - User authentication request received for username: 'ImpostorJoe'
+[2026-06-01 10:12:50.330] [WARNING] [AuthService] - Failed login attempt for username: 'ImpostorJoe'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:12:55.100] [INFO] [SessionManager] - Player 'ShadowHunter99' (ID: USR-88412) sent manual logout request.
+[2026-06-01 10:12:55.133] [SUCCESS] [SessionManager] - User 'ShadowHunter99' (ID: USR-88412) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:13:00.001] [INFO] [SystemDaemon] - Hotfix v3.0.1 deployment sequence starting. Forcing client termination protocols.
+[2026-06-01 10:13:00.050] [WARNING] [SessionManager] - Force disconnecting player 'SpeedyGonzales' (ID: USR-99031) due to game update (Patch v3.0.1).
+[2026-06-01 10:13:00.055] [SUCCESS] [SessionManager] - User 'SpeedyGonzales' (ID: USR-99031) auto-logged out due to update. Session terminated.
+[2026-06-01 10:13:05.100] [INFO] [AuthService] - Client connection established from IP: 10.2.1.44:41305
+[2026-06-01 10:13:05.145] [INFO] [AuthService] - User authentication request received for username: 'SpeedyGonzales'
+[2026-06-01 10:13:05.335] [SUCCESS] [AuthService] - User 'SpeedyGonzales' (ID: USR-99031) logged in successfully. Session token generated.
+[2026-06-01 10:13:10.110] [INFO] [AuthService] - Client connection established from IP: 192.168.7.55:31301
+[2026-06-01 10:13:10.142] [INFO] [AuthService] - User authentication request received for username: 'WrongUser123'
+[2026-06-01 10:13:10.325] [WARNING] [AuthService] - Failed login attempt for username: 'WrongUser123'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:13:15.100] [INFO] [AuthService] - Client connection established from IP: 192.168.1.105:60010
+[2026-06-01 10:13:15.133] [INFO] [AuthService] - User authentication request received for username: 'CyberNinja'
+[2026-06-01 10:13:15.312] [SUCCESS] [AuthService] - User 'CyberNinja' (ID: USR-77312) logged in successfully. Session token generated.
+[2026-06-01 10:13:20.120] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) opened the in-game cash shop.
+[2026-06-01 10:13:24.201] [INFO] [StoreService] - Player 'CyberNinja' (ID: USR-77312) initiated purchase for item: 'Weapon Camo - Gold' (SKU: ITM-CMP-999, Price: 2000 Gems).
+[2026-06-01 10:13:25.890] [SUCCESS] [PaymentGateway] - Transaction TXN-998150 processed successfully for user 'CyberNinja'. Amount: $14.99 USD.
+[2026-06-01 10:13:25.920] [SUCCESS] [StoreService] - Purchase complete. Item 'Weapon Camo - Gold' added to inventory of user 'CyberNinja'.
+[2026-06-01 10:13:30.001] [INFO] [SessionManager] - Player 'SpeedyGonzales' (ID: USR-99031) sent manual logout request.
+[2026-06-01 10:13:30.033] [SUCCESS] [SessionManager] - User 'SpeedyGonzales' (ID: USR-99031) logged out successfully. Connection terminated cleanly.
+[2026-06-01 10:13:35.110] [INFO] [AuthService] - Client connection established from IP: 10.0.1.88:51205
+[2026-06-01 10:13:35.145] [INFO] [AuthService] - User authentication request received for username: 'ElvenArcher'
+[2026-06-01 10:13:35.330] [SUCCESS] [AuthService] - User 'ElvenArcher' (ID: USR-33190) logged in successfully. Session token generated.
+[2026-06-01 10:13:40.110] [INFO] [AuthService] - Client connection established from IP: 192.168.8.12:62005
+[2026-06-01 10:13:40.145] [INFO] [AuthService] - User authentication request received for username: 'HackerMan101'
+[2026-06-01 10:13:40.335] [WARNING] [AuthService] - Failed login attempt for username: 'HackerMan101'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:13:45.200] [INFO] [StoreService] - Player 'ElvenArcher' (ID: USR-33190) opened the in-game cash shop.
+[2026-06-01 10:13:49.102] [INFO] [StoreService] - Player 'ElvenArcher' (ID: USR-33190) initiated purchase for item: 'Elven Hood' (SKU: ITM-HUD-001, Price: 1000 Gems).
+[2026-06-01 10:13:51.201] [SUCCESS] [PaymentGateway] - Transaction TXN-998151 requested by user 'ElvenArcher'. Awaiting user confirmation in payment window.
+[2026-06-01 10:13:55.880] [WARNING] [PaymentGateway] - Transaction TXN-998151 canceled by user 'ElvenArcher' before completion.
+[2026-06-01 10:13:55.910] [INFO] [StoreService] - Purchase session aborted for item 'Elven Hood' by user 'ElvenArcher'.
+[2026-06-01 10:14:00.001] [INFO] [SystemDaemon] - Scheduled maintenance deployment notice broadcasted: Minor Hotfix v3.0.2 deploying in 3 minutes.
+[2026-06-01 10:14:05.110] [INFO] [AuthService] - Client connection established from IP: 192.168.5.88:33305
+[2026-06-01 10:14:05.142] [INFO] [AuthService] - User authentication request received for username: 'ViperStrike'
+[2026-06-01 10:14:05.320] [WARNING] [AuthService] - Failed login attempt for username: 'ViperStrike'. Reason: Invalid credentials provided (Wrong password).
+[2026-06-01 10:14:10.100] [SessionManager] - End of generated stream sample segment with error logs integrated. Total entries handled.
